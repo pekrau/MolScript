@@ -22,6 +22,37 @@ proteins, in both schematic and detailed representations.
 
 The documentation is at [http://pekrau.github.io/MolScript/](http://pekrau.github.io/MolScript/).
 
+Installation
+------------
+
+### Using Conda
+
+MolScript is available on conda-forge and can be easily installed using:
+
+```bash
+conda install -c conda-forge molscript
+```
+
+### Using Mamba
+
+[Mamba](https://mamba.readthedocs.io/) is a fast, drop-in replacement for conda:
+
+```bash
+mamba install -c conda-forge molscript
+```
+
+### Using Pixi
+
+[Pixi](https://pixi.sh/) is a modern, fast package manager that uses conda packages. To install MolScript globally:
+
+```bash
+pixi global install molscript
+```
+
+### From Source
+
+For building from source, please see the [installation documentation](http://pekrau.github.io/MolScript/installation.html).
+
 Background
 ----------
 
