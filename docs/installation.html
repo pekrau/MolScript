@@ -8,6 +8,84 @@
 
 <h1 align=center>Installation</h1>
 
+<ul>
+<li><a href="#package-managers">Installation via Package Managers</a>
+  <ul>
+  <li><a href="#conda">Using Conda</a>
+  <li><a href="#mamba">Using Mamba</a>
+  <li><a href="#pixi">Using Pixi</a>
+  </ul>
+<li><a href="#source">Installation from Source</a>
+  <ul>
+  <li><a href="#distribution">The distribution</a>
+  <li><a href="#save">Save previous MolScript versions</a>
+  <li><a href="#unpacking">Unpacking the distribution file</a>
+  <li><a href="#directory">Directory structure of the distribution</a>
+  <li><a href="#external">External software libraries</a>
+  <li><a href="#Makefiles">The Makefiles</a>
+  <li><a href="#compiling">Compiling the software</a>
+  <li><a href="#examples">Rendering the example files</a>
+  </ul>
+</ul>
+
+<hr>
+<h2><a name="package-managers">Installation via Package Managers</a></h2>
+
+For most users, installing MolScript via a package manager is the easiest method.
+
+<h3><a name="conda">Using Conda</a></h3>
+
+MolScript is available on the conda-forge channel. You can install it using:
+
+<code><blockquote>
+conda install -c conda-forge molscript
+</blockquote></code>
+
+Or, if you have conda-forge configured as a priority channel:
+
+<code><blockquote>
+conda install molscript
+</blockquote></code>
+
+To configure conda-forge as a priority channel:
+
+<code><blockquote>
+conda config --add channels conda-forge<br>
+conda config --set channel_priority strict
+</blockquote></code>
+
+<h3><a name="mamba">Using Mamba</a></h3>
+
+<a href="https://mamba.readthedocs.io/">Mamba</a> is a fast, drop-in replacement for conda. You can install MolScript using:
+
+<code><blockquote>
+mamba install -c conda-forge molscript
+</blockquote></code>
+
+Or, if you have conda-forge configured as a priority channel:
+
+<code><blockquote>
+mamba install molscript
+</blockquote></code>
+
+<h3><a name="pixi">Using Pixi</a></h3>
+
+<a href="https://pixi.sh/">Pixi</a> is a modern, fast package manager that uses conda packages. To install MolScript globally with Pixi:
+
+<code><blockquote>
+pixi global install molscript
+</blockquote></code>
+
+Or, specifying the conda-forge channel explicitly:
+
+<code><blockquote>
+pixi global install -c conda-forge molscript
+</blockquote></code>
+
+<p>
+<hr>
+<h2><a name="source">Installation from Source</a></h2>
+
 The installation procedure for v2.1 has been simplified compared to
 v2.0. The directory structure of the distribution has changed.
 <p>
@@ -33,17 +111,7 @@ porting procedure to
 <a href="mailto:per.kraulis@gmail.com">per.kraulis@gmail.com</a>. The
 description will be incorporated into this documentation.
 
-<ul>
-<li><a href="#distribution">The distribution</a>
-<li><a href="#save">Save previous MolScript versions</a>
-<li><a href="#unpacking">Unpacking the distribution file</a>
-<li><a href="#directory">Directory structure of the distribution</a>
-<li><a href="#external">External software libraries</a>
-<li><a href="#Makefiles">The Makefiles</a>
-<li><a href="#compiling">Compiling the software</a>
-<li><a href="#examples">Rendering the example files</a>
-</ul>
-
+<p>
 <hr>
 <h2><a name="distribution">The distribution</a></h2>
 
